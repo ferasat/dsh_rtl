@@ -1,7 +1,8 @@
 {
   "name": "@local/dsh-rtl-persian",
   "version": "2.0.0",
-  "private": true,
+  "private": false,
+  "license": "MIT",
   "description": "Persian UI localization, right-to-left app layout, and code-safe RTL chat text for DeepSeek Harness.",
   "type": "module",
   "scripts": {
@@ -21,6 +22,7 @@
     "locale/*.json",
     "icon.svg",
     "README.md",
+    "LICENSE",
     "i18n/fa/*.json",
     "src",
     "scripts",
