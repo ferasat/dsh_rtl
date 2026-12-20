@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Persian UI & RTL layout",
+    "description": "Translates the DeepSeek Harness web UI to Persian, mirrors the interface right-to-left, and moves the sidebar to the right. Chat text stays code-safe, and the layout returns to LTR when another language is selected."
+  }
+}

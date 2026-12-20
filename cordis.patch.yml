@@ -1,0 +1,3 @@
+- insert:
+    - id: rtl-persian
+      name: '@local/dsh-rtl-persian'
